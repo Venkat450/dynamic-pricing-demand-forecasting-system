@@ -92,8 +92,3 @@ docker compose up --build
   "rolling_std_7": 12
 }
 ```
-
-## Resume-ready bullets
-Dynamic Pricing & Demand Forecasting System | Python, XGBoost, FastAPI
-- Built a demand forecasting model using gradient boosting to predict product sales from historical transactions, promotional signals, and seasonal time-series features.
-- Developed an elasticity-aware pricing engine and Streamlit simulation dashboard that recommends price changes to optimize revenue and expected margin.
